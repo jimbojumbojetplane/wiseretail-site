@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-powered automation projects and tools by WiseRetail">
+    <title>Automation Projects | WiseRetail</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .projects-hero {
+            background: linear-gradient(135deg, #141E41 0%, #36366D 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        
+        .projects-hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        .projects-hero p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+        
+        .projects-grid {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+        }
+        
+        .project-card h3 {
+            color: #141E41;
+            font-size: 24px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .project-card .icon {
+            font-size: 32px;
+        }
+        
+        .project-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .project-card .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+        
+        .project-card .tech-tag {
+            background: #f0f2f6;
+            color: #36366D;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        
+        .project-card .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #5D54A2 0%, #36366D 100%);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+        
+        .project-card .btn:hover {
+            background: linear-gradient(135deg, #36366D 0%, #141E41 100%);
+        }
+        
+        .project-card .btn-secondary {
+            background: transparent;
+            border: 2px solid #5D54A2;
+            color: #5D54A2;
+            margin-left: 10px;
+        }
+        
+        .project-card .btn-secondary:hover {
+            background: #5D54A2;
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .projects-hero h1 {
+                font-size: 32px;
+            }
+            
+            .projects-hero p {
+                font-size: 16px;
+            }
+            
+            .projects-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <img src="wiseretail-assets/customcolor_icon_customcolor_background.png" alt="WiseRetail Logo">
+                <span>WiseRetail.io</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/#work">Our Work</a></li>
+                <li><a href="/#about">About</a></li>
+                <li><a href="/automation-projects.html">Automation Projects</a></li>
+                <li><a href="/#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+    
+    <section class="projects-hero">
+        <h1>🤖 Automation Projects</h1>
+        <p>AI-powered tools and automation solutions for retail and telecommunications</p>
+    </section>
+    
+    <section class="projects-grid">
+        <!-- Project 1: Mobile Plans Dashboard -->
+        <div class="project-card">
+            <h3>
+                <span class="icon">📱</span>
+                Canadian Mobile Plans Dashboard
+            </h3>
+            <p>
+                Real-time comparison dashboard for Canadian mobile plans across 7 major carriers. 
+                Features tiered pricing visualization, detailed plan analysis, and automated data extraction pipeline.
+            </p>
+            <div class="tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">LLM/AI</span>
+                <span class="tech-tag">Web Scraping</span>
+                <span class="tech-tag">Data Pipeline</span>
+            </div>
+            <div>
+                <a href="/mobile-plans.html" class="btn">View Dashboard</a>
+                <a href="https://github.com/jimbojumbojetplane/rate_plan_pricing_extractor_v2" target="_blank" class="btn btn-secondary">GitHub</a>
+            </div>
+        </div>
+        
+        <!-- Placeholder for future projects -->
+        <div class="project-card" style="opacity: 0.6;">
+            <h3>
+                <span class="icon">🚀</span>
+                More Projects Coming Soon
+            </h3>
+            <p>
+                Additional automation projects and AI tools will be added here as they're developed.
+            </p>
+            <div class="tech-stack">
+                <span class="tech-tag">Coming Soon</span>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>WiseRetail</h4>
+                    <p>Toronto, ON, Canada</p>
+                    <p>Telecommunications Startup</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>Retail Channel Expansion</li>
+                        <li>Partnership Development</li>
+                        <li>Product Placement</li>
+                        <li>Telecom Distribution</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Toronto, ON, Canada</p>
+                    <p><a href="/#contact">Get in touch</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 WiseRetail. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
