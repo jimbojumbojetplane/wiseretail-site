@@ -16,10 +16,19 @@
   to = "/automation-projects.html"
   status = 200
 
+# Redirect mobile-plans directly to Streamlit (iframe doesn't work with Streamlit Cloud)
 [[redirects]]
   from = "/mobile-plans"
-  to = "/mobile-plans.html"
-  status = 200
+  to = "https://rateplanpricingextractorv2-vnglgpn4xjwqpxfrto5bmd.streamlit.app/"
+  status = 301
+  force = true
+
+# Also keep the HTML redirect page as backup
+[[redirects]]
+  from = "/mobile-plans.html"
+  to = "https://rateplanpricingextractorv2-vnglgpn4xjwqpxfrto5bmd.streamlit.app/"
+  status = 301
+  force = true
 
 [[redirects]]
   from = "/*"
